@@ -1,0 +1,4 @@
+/* Сайт = макет одной длинной картинкой, нарезанной на части (чтобы браузеры не упирались в лимит высоты) */
+html, body { margin: 0; padding: 0; background: #fff; }
+.page { width: 100%; }
+.page img { display: block; width: 100%; height: auto; }
